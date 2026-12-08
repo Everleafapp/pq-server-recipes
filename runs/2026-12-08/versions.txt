@@ -1,0 +1,11 @@
+date (UTC): 2026-12-08T00:52Z
+pq-site-check: 0.1.0
+openssl (cert tool): OpenSSL 3.6.2 7 Apr 2026 (Library: OpenSSL 3.6.2 7 Apr 2026)
+nginx: nginx version: nginx/1.30.8 built with OpenSSL 3.6.2 7 Apr 2026 
+caddy: v2.11.9 h1:bhZtcRKQOq0fuLvEgCdPYvUxXyGn9kzjG4lh2332DTE=
+haproxy: HAProxy version 3.2.28-4a1fa39 2026/11/26 Running on SSL library version : OpenSSL 3.6.2 7 Apr 2026 
+node: v24.14.1 (OpenSSL 3.5.5)
+go: go version go1.27.4 darwin/amd64
+java (27): openjdk version "27.0.1.1" 2026-11-17 OpenJDK Runtime Environment Corretto-27.0.1.1.4 (build 27.0.1.1+4-FR) 
+java (21): openjdk version "21.0.13.1" 2026-11-17 LTS OpenJDK Runtime Environment Temurin-21.0.13.1+2 (build 21.0.13.1+2-LTS) 
+bouncy castle: bcprov-jdk18on-1.87.jar bctls-jdk18on-1.87.jar bcutil-jdk18on-1.87.jar 
