@@ -1,0 +1,8 @@
+# Caddy 2.10.0 and later offer X25519MLKEM768 by default. A site block without a `curves` line already gets it.
+# Only if you set curves yourself, keep the hybrid in the list, first:
+example.com {
+	tls {
+		curves x25519mlkem768 x25519 secp256r1 secp384r1
+	}
+	respond "ok"
+}
